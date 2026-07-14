@@ -1,4 +1,40 @@
-# React + Vite
+   # 🎓 Student Management Dashboard
+
+A simple Student Management Dashboard built with **React.js**.
+
+## 🚀 Live Demo
+
+https://fantastic-rugelach-a81832.netlify.app/
+
+## 📂 GitHub Repository
+
+https://github.com/mpmydeen-ryto/student-dashboard
+
+## ✨ Features
+
+- ➕ Add Student
+- ✏️ Edit Student
+- ❌ Delete Student
+- 🔍 Search Student
+- 💾 Local Storage
+- 📱 Responsive Design
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+
+
+## 👨‍💻 Author
+
+Mohamed Pattani Mydeen
+   
+   
+   # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
